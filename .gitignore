@@ -1,0 +1,9 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+app/src/main/assets/www/lib/
+app/src/main/assets/www/wasm/
+app/src/main/assets/www/kiri/a1-device.json
+app/src/main/assets/www/kiri/KIRI-LICENSE.md
